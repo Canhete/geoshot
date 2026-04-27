@@ -17,8 +17,8 @@ com as informações das fotos filtradas.
 ```bash
 sudo apt install build-essential libexif-dev
 
-git clone <repo>
-cd <repo>
+git clone https://github.com/canhete/geoshot
+cd geoshot/
 
 make
 sudo make install
@@ -33,13 +33,13 @@ geoshot --create --dir ./fotos \
 Clone o repositório ou baixe o código-fonte:
 
 ```bash
-git clone <repo>
+git clone https://github.com/canhete/geoshot
 ```
 
 Acesse a pasta do programa.
 
 ```bash
-cd <repo>
+cd geoshot/
 ```
 
 Crie um executável com `make` e instale o programa.
